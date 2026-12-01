@@ -14443,5 +14443,52 @@
     "series": "science",
     "seriesTitle": "科学故事",
     "source": "环球科学"
+  },
+  {
+    "id": "2026-12-01-en",
+    "date": "2026年12月1日 · 星期二",
+    "dateShort": "12/01",
+    "title": "Good Morning, Little Heart (0-1 yr)",
+    "language": "en",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1 yr",
+    "preview": "The sun peeks in. A little one wakes and hears a soft drum: thump-thump, thump-thump.",
+    "moral": "Your heart is your special friend, always beating just for you.",
+    "content": [
+      "The sun peeks over the hill. Shh... it is morning.",
+      "A little one wakes up. Stretch, stretch. Yawn, yawn.",
+      "Then... thump-thump. Thump-thump.",
+      "What is that? It is a little drum. It goes thump-thump.",
+      "The little one puts a hand on the chest. Thump-thump. Thump-thump.",
+      "It is the heart! The heart goes thump-thump all day and all night.",
+      "When the little one runs, the heart goes thump-thump-thump, faster and faster!",
+      "When the little one rests, the heart goes thump... thump... slow and soft.",
+      "The heart is a tiny drummer. It plays just for you.",
+      "Mommy says, 'Good morning, little heart!'",
+      "The heart goes thump-thump. Thump-thump.",
+      "The little one smiles. Good morning, little heart! Good morning, sun! Good morning, you!"
+    ],
+    "category": "regular"
+  },
+  {
+    "id": "2026-12-01-cn",
+    "date": "2026年12月1日 · 星期二",
+    "dateShort": "12/01",
+    "title": "小云朵找情绪（0-1岁）",
+    "language": "zh",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1岁",
+    "preview": "天亮了，小云朵醒来，心里有点怪怪的。它飘到东，飘到西，想找一找：我到底怎么了呀？",
+    "moral": "每种情绪都像一朵小云，来了会走，走了还会来。不用怕，抱一抱它，心里就软软的、暖暖的。",
+    "content": [
+      "天亮了。太阳公公慢慢爬上来，红红的，暖暖的。小云朵醒来了，眨眨眼睛——咦，心里有点怪怪的。",
+      "小云朵飘呀飘，飘到花园里。看见小蜜蜂嗡嗡嗡，小蝴蝶扑棱扑棱。小云朵说：「我好像……有点生气。」生气是什么样？鼓鼓的，圆圆的，像个小皮球。呼——吹一口气，小皮球变小了一点点。",
+      "小云朵飘呀飘，飘到小河边。看见小鱼儿游游游，吐泡泡噗噗噗。小云朵说：「我好像……有点害羞。」害羞是什么样？低低的，软软的，像藏起来的小花瓣。抱一抱自己，花瓣就慢慢展开了。",
+      "小云朵飘呀飘，飘到树梢上。看见小鸟宝宝叽叽叽，躲在妈妈翅膀下。小云朵说：「我好像……有点害怕。」害怕是什么样？黑黑的，紧紧的，像关上了小门。小鸟妈妈拍拍它：不怕不怕，门开开，光就进来了。",
+      "小云朵飘呀飘，飘到山坡上。看见小羊羔咩咩咩，围着妈妈转圈圈。小云朵说：「我好像……有点嫉妒。」嫉妒是什么样？酸酸的，涩涩的，像没熟的小果子。小羊羔蹭蹭它：来，一起吃草，果子就甜啦。",
+      "后来啊，小云朵累了。它缩成小小一团，白白的，软软的，安安静静。风轻轻吹过来，像妈妈的手，一下，一下，摸着它。小云朵心里的怪怪，一点一点化开了，变成露珠，滴答——落进泥土里。",
+      "天亮了。太阳公公笑眯眯，小云朵也笑眯眯。它飘到宝宝窗前，轻轻说：「早安，宝宝。今天，你好吗？」"
+    ],
+    "category": "regular"
   }
 ]

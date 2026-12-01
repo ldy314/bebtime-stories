@@ -10,5 +10,17 @@
       }
     ],
     "totalAdded": 0
+  },
+  {
+    "timestamp": "2026-12-01T08:14:24.341Z",
+    "mode": "--batch-only",
+    "results": [
+      {
+        "plan": "A",
+        "added": 0,
+        "note": "auto-unlocked at runtime"
+      }
+    ],
+    "totalAdded": 0
   }
 ]
