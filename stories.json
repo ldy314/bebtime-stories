@@ -14738,5 +14738,55 @@
     "series": "dangdang",
     "seriesTitle": "黑猫当当历险记",
     "episode": 39
+  },
+  {
+    "id": "2026-12-06-en",
+    "date": "2026年12月6日 · 星期日",
+    "dateShort": "12/06",
+    "title": "The Little Splashy Fish (0-1 yr)",
+    "language": "en",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1 yr",
+    "preview": "Little Fish goes splash, splash, splash. She wants to find the big blue sea. Splash, splash, splash!",
+    "moral": "Little by little, you can do big things — and the world is so wonderful!",
+    "content": [
+      "Little Fish lives in a small pond. The pond is round and warm. Splash, splash, splash!",
+      "Little Fish says, 'I want to see the big blue sea.' Mama says, 'Swim, little one, swim.'",
+      "Little Fish wiggles her tail. Wiggly, wiggly, wiggle! Splash, splash, splash!",
+      "She meets a duck. 'Quack, quack!' says Duck. 'Follow me!' Splash, splash, splash!",
+      "She meets a frog. 'Ribbit, ribbit!' says Frog. 'Follow me!' Splash, splash, splash!",
+      "She meets a turtle. 'Slow and steady,' says Turtle. 'Follow me.' Splash, splash, splash!",
+      "The pond gets bigger. The water gets bluer. Splash, splash, splash!",
+      "Little Fish sees a big wave. Whoosh! Up she goes. Down she goes. Splash!",
+      "She is in the big blue sea! The sea is wide and deep. Splash, splash, splash!",
+      "Mama is there. 'You did it, little one!' Splash, splash, splash!",
+      "Little Fish wiggles her tail. Happy, happy, happy! The world is so wonderful!",
+      "Splash, splash, splash. Little Fish sleeps in the big blue sea. Shhh."
+    ],
+    "category": "regular"
+  },
+  {
+    "id": "2026-12-06-cn",
+    "date": "2026年12月6日 · 星期日",
+    "dateShort": "12/06",
+    "title": "会唱歌的贝壳（0-1岁）",
+    "language": "zh",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1岁",
+    "preview": "海滩上，有一个小贝壳。小贝壳，白白的，圆圆的，躺在沙子上晒太阳。",
+    "moral": "每个小东西都有自己奇妙的声音，只要安静下来，就能发现世界的美好。",
+    "content": [
+      "海滩上，有一个小贝壳。小贝壳，白白的，圆圆的，躺在沙子上晒太阳。",
+      "哗——哗——，海浪轻轻拍过来，挠了挠小贝壳的痒痒。小贝壳「咯咯」笑，笑出一串小泡泡。",
+      "宝宝走过来，捡起小贝壳。小贝壳贴在宝宝耳朵上——嗯？有声音！",
+      "呜——呜——，像风在吹。哗——哗——，像海在唱。小贝壳会唱歌呀！",
+      "宝宝把小贝壳贴在另一只耳朵上。呜——呜——，哗——哗——，小贝壳还在唱。",
+      "宝宝笑了，把小贝壳贴在妈妈耳朵上。妈妈听一听，说：『哇，是大海的声音！』",
+      "小贝壳唱呀唱，唱得宝宝眼皮沉沉的。呜——呜——，像摇篮曲。哗——哗——，像妈妈的手，轻轻拍。",
+      "宝宝抱着小贝壳，闭上眼睛。小贝壳还在唱，唱给宝宝的梦听。",
+      "原来呀，小贝壳把大海的声音藏在了肚子里。每个小贝壳，都是一座小小的海。",
+      "现在，宝宝知道了：只要安静下来，轻轻听——世界到处都有奇妙的声音。"
+    ],
+    "category": "regular"
   }
 ]
