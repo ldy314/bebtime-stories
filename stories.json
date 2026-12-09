@@ -14949,5 +14949,54 @@
     "series": "science",
     "seriesTitle": "科学故事",
     "source": "环球科学"
+  },
+  {
+    "id": "2026-12-09-en",
+    "date": "2026年12月9日 · 星期三",
+    "dateShort": "12/09",
+    "title": "The Thank-You Tree (0-1 yr)",
+    "language": "en",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1 yr",
+    "preview": "In a cozy little town, a tree grows with leaves that shimmer and shine. When someone says 'thank you,' a leaf goes ping! and a new one grows.",
+    "moral": "Saying 'thank you' makes good feelings grow, just like leaves on a tree.",
+    "content": [
+      "In a cozy little town, where the hills roll round, stood a tree with leaves that made a tinkly sound. Ping! went a leaf. Pong! went another. It was the Thank-You Tree, like no other.",
+      "Little Bird flew by. 'Tweet, tweet! Thank you, tree, for the shade so sweet!' Ping! went a leaf. A new leaf grew. 'Thank you, bird!' said the tree. 'Thank you, too!'",
+      "Little Bunny hopped near. 'Boing, boing! Thank you, tree, for the breeze so clear!' Pong! went a leaf. A new leaf grew. 'Thank you, bunny!' said the tree. 'Thank you, too!'",
+      "Little Bear waddled by. 'Grrr, grrr! Thank you, tree, for the branches high!' Ping! went a leaf. A new leaf grew. 'Thank you, bear!' said the tree. 'Thank you, too!'",
+      "But one day, a Grumpy Grump stomped by. 'Hmph! No thank yous from me!' he said with a sigh. The tree went still. No ping. No pong. The leaves drooped low. Something was wrong.",
+      "Little Bird said, 'Tweet, tweet! Try it, Grumpy Grump! Say thank you, just once, and see the jump!' Grumpy Grump frowned. 'Thank you? For what?' 'For your fuzzy hat! It's soft a lot!'",
+      "Grumpy Grump blinked. 'Thank you... hat?' Ping! went a leaf! A new leaf grew! Grumpy Grump smiled a tiny smile. 'Thank you, tree! Thank you, bird! Thank you, hat!' Ping! Pong! Ping! The leaves all grew!",
+      "And from that night on, when the stars shine bright, the Thank-You Tree glows with a gentle light. Ping! Pong! Ping! It whispers soft and low, 'Thank you for today. Good night. Good night.'"
+    ],
+    "category": "regular"
+  },
+  {
+    "id": "2026-12-09-cn",
+    "date": "2026年12月9日 · 星期三",
+    "dateShort": "12/09",
+    "title": "路灯爷爷讲故事（0-1岁·城市与建筑）",
+    "language": "zh",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1岁",
+    "preview": "城市里，有一盏路灯爷爷。路灯爷爷，高高的，亮亮的，站在小路边。",
+    "moral": "城市里的每一样东西，都在安安静静地陪着我们。路灯爷爷的光，就是夜里暖暖的拥抱。",
+    "content": [
+      "城市里，有一盏路灯爷爷。路灯爷爷，高高的，亮亮的，站在小路边。",
+      "天黑了。路灯爷爷眨眨眼，亮了。黄黄的光，暖暖的，照在地上，像一块小毯子。",
+      "小蚂蚁爬过来，问：路灯爷爷，你亮亮的，在干什么呀？路灯爷爷说：我在讲故事呀。",
+      "小蚂蚁问：讲什么故事呀？路灯爷爷说：你听——呼——呼——是风在吹。沙——沙——是树在摇。",
+      "小蚂蚁听啊听，听着听着，眼睛慢慢闭上了。呼——呼——沙——沙——",
+      "小蜗牛问：讲什么故事呀？路灯爷爷说：你听——滴答——滴答——是水在落。叮——叮——是自行车铃在响。",
+      "小蜗牛听啊听，听着听着，触角慢慢缩回去了。滴答——滴答——叮——叮——",
+      "小宝宝躺在小床上，眼睛睁得圆溜溜。妈妈轻轻说：你听，路灯爷爷也在给宝宝讲故事呢。",
+      "宝宝竖起小耳朵。呼——呼——沙——沙——滴答——滴答——叮——叮——",
+      "路灯爷爷的光，暖暖的，柔柔的，照进窗户里，照在宝宝的小被子上。",
+      "宝宝打了一个小哈欠，眼睛慢慢闭上了。呼——呼——沙——沙——",
+      "路灯爷爷轻轻说：晚安，小蚂蚁。晚安，小蜗牛。晚安，小宝宝。",
+      "星星在天上眨眨眼。路灯爷爷的光，一直亮着，亮着，像一句暖暖的晚安。"
+    ],
+    "category": "regular"
   }
 ]
