@@ -15097,5 +15097,54 @@
       "风轻轻吹，草轻轻摇。小乌龟慢慢闭上眼睛，心里暖暖的：原来世界这么奇妙呀。"
     ],
     "category": "regular"
+  },
+  {
+    "id": "2026-12-12-en",
+    "date": "2026年12月12日 · 星期六",
+    "dateShort": "12/12",
+    "title": "Goodnight, Little Storybook (0-1 yr)",
+    "language": "en",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1 yr",
+    "preview": "A little storybook sits on a shelf in a cozy room. It waits for a small hand to open it and begin a journey of words.",
+    "moral": "Stories are like gentle friends that help us drift off to sleep, and the words we share at bedtime wrap us in warmth and love.",
+    "content": [
+      "In a cozy little room, on a low wooden shelf, sits a little storybook. Its cover is soft, its pages are smooth, and it waits, and it waits, and it waits.",
+      "The room is quiet. The lamp glows gold. The clock goes tick, tick, tick. The little storybook whispers, 'Shhh, shhh, shhh.'",
+      "Then comes a small hand. Pat, pat, pat. A little one climbs up, up, up. The storybook opens with a soft, 'Creak.'",
+      "Page one says: 'Hello, little one. Hello, hello.' The words are round and warm, like pebbles in a stream.",
+      "Turn the page. Flip, flip, flip. Here is a duck. Quack, quack, quack. The duck waddles, waddle, waddle. The little one smiles.",
+      "Turn the page. Flip, flip, flip. Here is a cow. Moo, moo, moo. The cow chews, munch, munch, munch. The little one yawns.",
+      "Turn the page. Flip, flip, flip. Here is a sheep. Baa, baa, baa. The sheep hops, hop, hop, hop. The little one's eyes grow heavy.",
+      "Turn the page. Flip, flip, flip. Here is a star. Twinkle, twinkle, twinkle. The star shines, glow, glow, glow. The little one blinks, blink, blink.",
+      "The words on the page begin to hum. Hummm, hummm, hummm. They hum a little tune, soft and low. The little one's head nods, nod, nod.",
+      "The storybook whispers, 'Shhh, shhh, shhh. Rest now, little one. The duck is sleeping. The cow is sleeping. The sheep is sleeping. The star is sleeping.'",
+      "The little one's eyes close. The storybook's pages settle. Flutter, flutter, flutter. The room is warm. The lamp is low. The clock goes tick, tick, tick.",
+      "And the little storybook says, 'Goodnight, little one. Goodnight, goodnight, goodnight.'"
+    ],
+    "category": "regular"
+  },
+  {
+    "id": "2026-12-12-cn",
+    "date": "2026年12月12日 · 星期六",
+    "dateShort": "12/12",
+    "title": "爸爸的鼾声·小火车（0-1岁·晚安摇篮曲）",
+    "language": "zh",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1岁",
+    "preview": "天黑了，灯灭了。爸爸躺下来，呼——呼——，像一列小火车。",
+    "moral": "爸爸的鼾声是看不见的摇篮曲，听着听着，宝宝就安心地睡着了。",
+    "content": [
+      "天黑了，灯灭了。爸爸躺下来，呼——呼——，像一列小火车。",
+      "小火车，开呀开。呼——呼——，开过软软的枕头山。呼——呼——，开过暖暖的被子洞。",
+      "宝宝睁着小眼睛，听呀听。呼——呼——，小火车慢悠悠。呼——呼——，小火车稳当当。",
+      "妈妈轻轻拍，拍呀拍。啪——啪——，像小雨点。啪——啪——，像小树叶。",
+      "呼——呼——，火车钻进云朵里。云朵软软，云朵白白。呼——呼——，火车停在星星站。",
+      "宝宝的小手松开了。宝宝的小脚不动了。呼——呼——，呼——呼——。",
+      "火车不开了，星星眨眨眼。月亮弯弯，像摇摇船。摇呀摇，摇呀摇。",
+      "宝宝闭上眼，跟着火车走。走到梦里去，梦里也有呼——呼——。",
+      "晚安，小火车。晚安，星星站。晚安，宝宝的小枕头。"
+    ],
+    "category": "regular"
   }
 ]
