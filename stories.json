@@ -15168,5 +15168,52 @@
     "series": "dangdang",
     "seriesTitle": "黑猫当当历险记",
     "episode": 40
+  },
+  {
+    "id": "2026-12-13-en",
+    "date": "2026年12月13日 · 星期日",
+    "dateShort": "12/13",
+    "title": "The Robot's Feeling Chip (0-1 yr)",
+    "language": "en",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1 yr",
+    "preview": "A little robot named Beep has a feeling chip. It goes bing, bing, bing.",
+    "moral": "Feelings are like little lights inside us — sharing them makes them warm and bright.",
+    "content": [
+      "In a cozy little room, a little robot named Beep sits on a soft rug. Beep has a shiny round head and two bright eyes. Beep has a special chip inside — a feeling chip. It goes bing, bing, bing.",
+      "Beep touches a soft red ball. The feeling chip goes bing! Beep feels warm. Beep says, 'Warm, warm, warm.'",
+      "Beep touches a cool blue block. The feeling chip goes bing! Beep feels calm. Beep says, 'Calm, calm, calm.'",
+      "Beep hears a loud drum. Boom, boom, boom! The feeling chip goes bing! Beep feels a little startle. Beep says, 'Boo, boo, boo.'",
+      "Mama comes and gives Beep a hug. The feeling chip goes bing, bing, bing! Beep feels loved. Beep says, 'Hug, hug, hug.'",
+      "Beep sees a twinkly light. Blink, blink, blink. The feeling chip goes bing! Beep feels sleepy. Beep says, 'Yawn, yawn, yawn.'",
+      "Beep closes its bright eyes. The feeling chip goes bing, bing, bing — soft and slow. Beep whispers, 'Good night, warm. Good night, calm. Good night, hug. Good night.'",
+      "And the little feeling chip glows like a tiny star. Bing, bing, bing. Good night, Beep. Good night, little chip. Good night."
+    ],
+    "category": "regular"
+  },
+  {
+    "id": "2026-12-13-cn",
+    "date": "2026年12月13日 · 星期日",
+    "dateShort": "12/13",
+    "title": "老爷爷的呼噜小院（0-1岁·晚安摇篮曲）",
+    "language": "zh",
+    "ageGroup": "0-1",
+    "ageLabel": "0-1岁",
+    "preview": "老爷爷有个小院子，院子里有棵老槐树。天黑了，老爷爷躺下来，呼噜呼噜，像打雷一样。",
+    "moral": "每个人睡觉的声音都不一样，听着这些声音，心里就安安稳稳的，像被温柔抱着一样。",
+    "content": [
+      "老爷爷有个小院子，院子里有棵老槐树。老槐树，高高的，叶子绿绿的，风一吹，沙沙沙，沙沙沙。",
+      "天黑了，月亮出来了。老爷爷搬出小竹椅，坐在老槐树下，摇着蒲扇，扇呀扇，扇呀扇。",
+      "老爷爷打哈欠了：啊——哈——。老爷爷躺下来，闭上眼睛。呼噜，呼噜，呼噜噜——像打雷一样。",
+      "小黄狗听见了，竖起耳朵：汪汪，汪汪！老爷爷的呼噜声，咕噜咕噜，像小鼓在敲。",
+      "小花猫听见了，摇摇尾巴：喵喵，喵喵！老爷爷的呼噜声，呼噜呼噜，像小河流水。",
+      "小蛐蛐听见了，抖抖翅膀：蛐蛐，蛐蛐！老爷爷的呼噜声，呼——噜——，像风穿过树梢。",
+      "小宝宝躺在小床上，听着听着，眼睛慢慢闭上了。呼噜，呼噜，老爷爷的呼噜声，一下，一下，像摇篮轻轻摇。",
+      "小黄狗趴在门口，呼——呼——，睡着了。小花猫蜷在窗台，呼——呼——，睡着了。小蛐蛐躲在草丛，呼——呼——，睡着了。",
+      "老槐树也睡着了，叶子不响了。月亮笑眯眯，星星眨眨眼。小院子安安静静，只有老爷爷的呼噜声：呼噜，呼噜，呼噜噜——",
+      "小宝宝，听呀听，呼噜声像小枕头，软软的，暖暖的。呼噜声像小被子，轻轻的，柔柔的。小宝宝，睡着了。",
+      "晚安，老爷爷。晚安，小黄狗。晚安，小花猫。晚安，小蛐蛐。晚安，老槐树。晚安，小院子。晚安，小宝宝。"
+    ],
+    "category": "regular"
   }
 ]
